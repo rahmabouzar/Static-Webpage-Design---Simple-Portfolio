@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahma Bouzar — Frontend Developer</title>
+  <meta name="description" content="Portfolio of Rahma Bouzar, frontend developer and MSc Information Systems & Data student, specializing in semantic, accessible interfaces.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="#top" class="logo" aria-label="Rahma Bouzar, home">
+        <span class="logo__mark">RB</span>
+        <span class="logo__rev">REV 1.0</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__grid">
+        <p class="eyebrow">FRONTEND / VISUAL MEMORY — SHEET 01</p>
+        <h1 class="hero__title">Rahma Bouzar<br><span>builds interfaces backed by data logic.</span></h1>
+        <p class="hero__lede">
+          Frontend developer with a passion for turning ideas into clean,
+          responsive interfaces. Currently pursuing an MSc in Information
+          Systems &amp; Data at USTO-MB, I bridge the gap between great user
+          experiences and smart, data-driven decisions.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#experience">View Experience</a>
+          <a class="btn btn--ghost" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero__diagram" aria-hidden="true">
+        <div class="id-card">
+          <figure class="id-card__photo">
+            <img
+              src="images/avatar.webp"
+              width="736" height="736"
+              alt="Pixel-art illustration of a calico cat, Rahma Bouzar's profile avatar"
+              loading="eager">
+          </figure>
+          <div class="id-card__plate">
+            <span class="id-card__label">OPERATOR</span>
+            <span class="id-card__value">R. BOUZAR</span>
+            <span class="id-card__label">ROLE</span>
+            <span class="id-card__value">FRONTEND DEV</span>
+          </div>
+          <span class="dim dim--top">FRAME: 736 × 736</span>
+          <span class="dim dim--side">STATUS: ACTIVE</span>
+        </div>
+        <span class="stamp" role="img" aria-label="Approved stamp">APPROVED</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <p class="eyebrow">01 — ABOUT</p>
+      <h2 id="about-title">The person behind the markup</h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            I'm a frontend developer who treats a webpage the way an engineer
+            treats a building: nothing ships until the structure is sound.
+            My internship at Smarter Agency taught me that discipline —
+            clean markup, one clear heading hierarchy, no div soup — and it
+            still shapes everything I build today.
+          </p>
+          <p>
+            Alongside frontend work, I'm pursuing a Master's in Information
+            Systems &amp; Data, which means I care as much about how data
+            moves through a system as I do about how it's presented. Good
+            frontend work is invisible when it's done right — and better
+            still when it's backed by a solid understanding of the data
+            underneath it.
+          </p>
+          <ul class="about__facts">
+            <li><span>Based in</span> Adrar, Algeria</li>
+            <li><span>Focus</span> Frontend Development &amp; Data Systems</li>
+            <li><span>Currently</span> MSc Student, USTO-MB &middot; HR Supervisor, GDG on Campus</li>
+          </ul>
+        </div>
+        <aside class="about__specs" aria-label="Quick facts">
+          <div class="specs-plate">
+            <span class="specs-plate__tag">SPEC SHEET</span>
+            <dl class="specs-plate__list">
+              <div>
+                <dt>Education</dt>
+                <dd>MSc, Information Systems &amp; Data — USTO-MB (2025–2027)</dd>
+              </div>
+              <div>
+                <dt>Prior degree</dt>
+                <dd>BSc, Web &amp; Mobile Development — Univ. Djelfa (2022–2025)</dd>
+              </div>
+              <div>
+                <dt>Languages</dt>
+                <dd>Arabic · French · English</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills section" aria-labelledby="skills-title">
+      <p class="eyebrow">02 — SKILLS</p>
+      <h2 id="skills-title">Component blueprint</h2>
+      <p class="section-lede">Each skill, built once and reused everywhere — the same DRY logic I apply in code.</p>
+
+      <div class="skills__grid">
+        <article class="skill-card">
+          <span class="skill-card__tag">MARKUP</span>
+          <h3>Frontend Engineering</h3>
+          <p>React, Next.js, TypeScript, and Tailwind CSS — building responsive UIs with clean, semantic structure.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-card__tag">DATA</span>
+          <h3>Backend &amp; APIs</h3>
+          <p>Firebase Authentication and Firestore for real-time data, plus REST API integration for dynamic pages.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-card__tag">CLOUD</span>
+          <h3>AWS Cloud Foundations</h3>
+          <p>Amazon EC2, EBS, and RDS — AWS Academy Graduate with hands-on cloud infrastructure fundamentals.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-card__tag">QUALITY</span>
+          <h3>Testing &amp; Tooling</h3>
+          <p>80%+ test coverage with Jest, Git hooks via Husky, and disciplined Git/GitHub version control.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-card__tag">SYSTEMS</span>
+          <h3>Information Systems &amp; Data</h3>
+          <p>Coursework in machine learning, modeling &amp; simulation, and multidimensional statistics informs how I build.</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-card__tag">TEAM</span>
+          <h3>Collaboration</h3>
+          <p>Agile/Scrum workflows, ClickUp and Slack coordination, and cross-branch Git collaboration.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="projects section" aria-labelledby="experience-title">
+      <p class="eyebrow">03 — EXPERIENCE</p>
+      <h2 id="experience-title">Shipped &amp; approved</h2>
+      <p class="section-lede">Selected work, inspected and passed through the quality gate before release.</p>
+
+      <div class="projects__grid">
+        <article class="project-card">
+          <div class="project-card__media" aria-hidden="true">
+            <svg class="card-icon" viewBox="0 0 100 70" role="img" aria-hidden="true">
+              <rect x="4" y="4" width="92" height="62" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M18 46 L34 24 L50 40 L64 20 L84 46" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="34" cy="24" r="3" fill="currentColor"/>
+              <circle cx="64" cy="20" r="3" fill="currentColor"/>
+            </svg>
+            <span class="stamp stamp--small" role="img" aria-label="Approved">APPROVED</span>
+          </div>
+          <div class="project-card__body">
+            <h3>AutoMatch — Smarter Agency</h3>
+            <p>Frontend Developer Intern (Jan–Apr 2025). Built responsive UIs for a car-brokerage platform with React, Next.js, and Tailwind CSS; integrated Firebase for auth and real-time data; shipped registration, checkout, and listing flows with 80%+ Jest coverage.</p>
+            <ul class="project-card__tags">
+              <li>React</li>
+              <li>Firebase</li>
+              <li>Jest</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__media" aria-hidden="true">
+            <svg class="card-icon" viewBox="0 0 100 70" role="img" aria-hidden="true">
+              <circle cx="34" cy="26" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="66" cy="26" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M14 58c2-14 14-20 20-20s18 6 20 20" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M46 58c2-14 14-20 20-20s18 6 20 20" fill="none" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <span class="stamp stamp--small" role="img" aria-label="Approved">APPROVED</span>
+          </div>
+          <div class="project-card__body">
+            <h3>GDG on Campus USTO-MB</h3>
+            <p>HR Supervisor, Dev &amp; IT Department (Feb 2026–Present). Coordinating a technical community team, supporting developer events and onboarding at Google Developer Groups on Campus, Bir el-Djir.</p>
+            <ul class="project-card__tags">
+              <li>Leadership</li>
+              <li>Community</li>
+              <li>Ops</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__media" aria-hidden="true">
+            <svg class="card-icon" viewBox="0 0 100 70" role="img" aria-hidden="true">
+              <rect x="14" y="34" width="10" height="26" fill="currentColor"/>
+              <rect x="32" y="20" width="10" height="40" fill="currentColor"/>
+              <rect x="50" y="42" width="10" height="18" fill="currentColor"/>
+              <rect x="68" y="12" width="10" height="48" fill="currentColor"/>
+              <path d="M8 64h84" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <span class="stamp stamp--small" role="img" aria-label="Approved">APPROVED</span>
+          </div>
+          <div class="project-card__body">
+            <h3>Public Sector Internships</h3>
+            <p>Daïra de Timimoun (Mar–Apr 2024) and Algérie Télécom (Mar–Apr 2023). Administrative case processing and data entry across government platforms, plus hands-on exposure to telecom operational-support systems (NGBSS, SDM, WFM) and FTTH/FTTX technologies.</p>
+            <ul class="project-card__tags">
+              <li>Data Entry</li>
+              <li>Excel</li>
+              <li>Operations</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="education section" aria-labelledby="education-title">
+      <p class="eyebrow">04 — EDUCATION</p>
+      <h2 id="education-title">Structural foundations</h2>
+      <p class="section-lede">The coursework and credentials the rest of this page is built on.</p>
+
+      <div class="education__grid">
+        <article class="education-card">
+          <span class="education-card__years">2025 – 2027</span>
+          <h3>MSc, Information Systems &amp; Data</h3>
+          <p class="education-card__place">Sciences and Technology University of Oran — Mohamed Boudiaf (USTO-MB)</p>
+          <p>Coursework spanning machine learning, logical foundations of computer science, modeling &amp; simulation, and multidimensional statistics.</p>
+        </article>
+        <article class="education-card">
+          <span class="education-card__years">2022 – 2025</span>
+          <h3>BSc, Web &amp; Mobile Development</h3>
+          <p class="education-card__place">Centre Universitaire Ziane Achour de Djelfa</p>
+          <p>Foundational training in web and mobile application development, leading into a frontend-focused internship at Smarter Agency.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="certifications section" aria-labelledby="certifications-title">
+      <p class="eyebrow">05 — CERTIFICATIONS</p>
+      <h2 id="certifications-title">Verified &amp; on file</h2>
+      <p class="section-lede">Credentials earned alongside coursework and internships.</p>
+
+      <ul class="certs__list">
+        <li>Git &amp; GitHub Certificate of Achievement</li>
+        <li>AWS Academy Graduate — Cloud Foundations</li>
+        <li>Programming Foundations: Fundamentals</li>
+        <li>Introduction to Career Skills in Software Development</li>
+        <li>Fundamentals of Digital Marketing</li>
+      </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section" aria-labelledby="contact-title">
+      <div class="contact__panel">
+        <p class="eyebrow eyebrow--light">06 — CONTACT</p>
+        <h2 id="contact-title">Let's build something structural.</h2>
+        <p class="contact__lede">Open to frontend roles, internships, and collaborations.</p>
+        <ul class="contact__list">
+          <li>
+            <span class="contact__label">Email</span>
+            <a href="mailto:rahmabouzar2004@gmail.com">rahmabouzar2004@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact__label">Location</span>
+            <span>Adrar, Algeria</span>
+          </li>
+          <li>
+            <span class="contact__label">Elsewhere</span>
+            <a href="https://github.com/rahmabouzar" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/rahmabouzar-8b5001325" target="_blank" rel="noopener">LinkedIn</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rahma Bouzar. Built with semantic HTML &amp; CSS — no frameworks, no shortcuts.</p>
+  </footer>
+
+</body>
+</html>
