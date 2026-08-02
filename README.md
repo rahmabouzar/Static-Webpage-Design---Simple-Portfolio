@@ -4,6 +4,7 @@ A static portfolio site built for **Project 1: Static Webpage Design** of the
 DecodeLabs Frontend Development Industrial Training Kit (Batch 2026).
 
 🔗 Live structure: `index.html` + `style.css` (no build step, no frameworks)
+ ![Home](images/screencapture-Static-Webpage-Design-Simple-Portfolio-index-html.png)
 
 ---
 
